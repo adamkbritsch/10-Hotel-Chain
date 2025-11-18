@@ -1,0 +1,30 @@
+@media (max-width: 900px) {
+  .story__grid,
+  .data-callout__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .collection__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__stats {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .hero-card,
+  .journey-card {
+    padding: 1.25rem;
+  }
+
+  .property-card__body {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "urban-atelier",
+    "name": "Urban Atelier",
+    "tag": "City lab",
+    "audience": "Design-forward founders",
+    "style": "Soft brutalism + botanical canopy",
+    "suiteCount": 62,
+    "description": "A downtown headquarters for creative travelers with gallery residencies and kinetic lighting installations.",
+    "address": ["123 Atelier Ave", "Seattle, WA"],
+    "phone": "+1-206-555-0148",
+    "image": "images/urban-atelier.webp"
+  },
+  {
+    "id": "sierra-solace",
+    "name": "Sierra Solace",
+    "tag": "Desert wellness",
+    "audience": "Wellness collectives",
+    "style": "Adobe minimalism",
+    "suiteCount": 38,
+    "description": "All-suite retreat featuring sunrise sound baths, cold-plunge decks, and chef-led slow dining.",
+    "address": ["88 Solstice Way", "Palm Desert, CA"],
+    "phone": "+1-760-555-0182",
+    "image": "images/sierra-solace.webp"
+  },
+  {
+    "id": "tide-timber",
+    "name": "Tide & Timber",
+    "tag": "Coastal members club",
+    "audience": "Culinary nomads",
+    "style": "Nordic maritime",
+    "suiteCount": 44,
+    "description": "Seaside hotel that transforms into a music salon nightly with vinyl DJ residencies and sail-in arrivals.",
+    "address": ["417 Drift Pier", "Portland, ME"],
+    "phone": "+1-207-555-0114",
+    "image": "images/tide-timber.webp"
+  },
+  {
+    "id": "firline-refuge",
+    "name": "Firline Refuge",
+    "tag": "Alpine lodge",
+    "audience": "Backcountry skiers",
+    "style": "Wood-fired modernism",
+    "suiteCount": 51,
+    "description": "Slopeside lodge with a recovery wing, ski concierge, and guided splitboard tours.",
+    "address": ["6 Summit Track", "Telluride, CO"],
+    "phone": "+1-970-555-0199",
+    "image": "images/firline-refuge.webp"
+  },
+  {
+    "id": "ember-dunes",
+    "name": "Ember Dunes Spa",
+    "tag": "Volcanic retreat",
+    "audience": "Restorative travelers",
+    "style": "Terracotta brutalism",
+    "suiteCount": 32,
+    "description": "Geothermal soaking pools, obsidian massage suites, and lantern-lit desert hikes.",
+    "address": ["77 Ember Loop", "Sedona, AZ"],
+    "phone": "+1-928-555-0102",
+    "image": "images/ember-dunes.webp"
+  },
+  {
+    "id": "lumen-harbor",
+    "name": "Lumen Harbor Studios",
+    "tag": "Harbor residencies",
+    "audience": "Film and photo crews",
+    "style": "Modern seaboard lofts",
+    "suiteCount": 48,
+    "description": "Floating sound stages, blackout suites, and culinary lighting labs for crews on the go.",
+    "address": ["502 Beacon Quay", "Halifax, NS"],
+    "phone": "+1-782-555-0126",
+    "image": "images/lumen-harbor.webp"
+  },
+  {
+    "id": "solstice-highlands",
+    "name": "Solstice Highlands",
+    "tag": "Highland estate",
+    "audience": "Slow travel families",
+    "style": "Glasshouse manor",
+    "suiteCount": 29,
+    "description": "Fire-lit tasting salons, foraging walks, and indoor-outdoor suites overlooking loch country.",
+    "address": ["12 Aerie Lane", "Isle of Skye, UK"],
+    "phone": "+44-1470-555-011",
+    "image": "images/solstice-highlands.webp"
+  },
+  {
+    "id": "verdant-nook",
+    "name": "Verdant Nook",
+    "tag": "Jungle studio",
+    "audience": "Sound healers",
+    "style": "Canopy minimal",
+    "suiteCount": 36,
+    "description": "Suspended bungalows with analog listening rooms, cacao ceremonies, and canopy dining.",
+    "address": ["4 Selva Road", "Sayulita, MX"],
+    "phone": "+52-322-555-0173",
+    "image": "images/verdant-nook.webp"
+  }
+]

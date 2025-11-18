@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Horizon Atlas Collection</title>
+    <meta name="description" content="The Horizon Atlas Collection unites independent hotels with shared service rituals, distinct narratives, and a single digital home.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="page-wrapper">
+    <div class="page-content">
+        <header class="site-header" id="top">
+            <div class="container header__layout">
+                <a class="brand" href="#hero">
+                    <img class="brand-logo" src="images/logo1x.png" srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x" alt="Horizon Atlas Hotels logo">
+                    <span class="brand-text">
+                        <span class="brand-title">Horizon Atlas Hotels</span>
+                        <span class="brand-subtitle">Independent stays &middot; Shared promise</span>
+                    </span>
+                </a>
+                <button id="hamburgerButton" class="nav-toggle" type="button" aria-expanded="false" aria-controls="drawer-nav">
+                    <span class="sr-only">Toggle navigation</span>
+                </button>
+                <nav class="site-nav site-nav--inline" aria-label="Primary">
+                    <ul>
+                        <li><a href="#hero" class="is-active">Overview</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#journeys">Journeys</a></li>
+                        <li><a href="#operations">Operations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+<main>
+    <section class="section hero" id="hero">
+        <div class="container hero__grid">
+            <div class="hero__copy">
+                <p class="eyebrow">The Horizon Atlas Collection</p>
+                <h1>One brand house, seven radically different hotels.</h1>
+                <p class="lede">Horizon Atlas unites boutique properties that speak to distinct travelers&mdash;desert wellness seekers, culinary nomads, nightlife regulars, and alpine purists. Each address keeps its voice while sharing our service rituals.</p>
+                <div class="hero__actions">
+                    <a class="btn btn-primary" href="#collection">Explore the roster</a>
+                    <a class="btn btn-secondary" href="#operations">Explore operations</a>
+                </div>
+                <ul class="hero__stats">
+                    <li><span class="stat-number">07</span>flagship hotels</li>
+                    <li><span class="stat-number">05</span>guest archetypes</li>
+                    <li><span class="stat-number">24/7</span>house teams</li>
+                </ul>
+            </div>
+            <div class="hero__panel">
+                <article class="hero-card">
+                    <p class="eyebrow">Next launch</p>
+                    <h3>Adriatic shoreline residence</h3>
+                    <p>Opens Summer 2025. Curated for culinary travelers with a saltwater spa wing.</p>
+                    <ul>
+                        <li>Lead architect: Atelier Ora</li>
+                        <li>Signature ritual: Tide table dinners</li>
+                    </ul>
+                </article>
+                <article class="hero-card hero-card--alt">
+                    <h3>Property operations pipeline</h3>
+                    <p>Upcoming platform releases keep each hotel profile aligned with its latest amenities, rituals, and voice.</p>
+                    <a class="btn btn-small btn-outline" href="#operations">Review the plan</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--alt collection" id="collection">
+        <div class="container">
+            <div class="section__intro">
+                <p class="eyebrow">Hotel roster preview</p>
+                <h2>The collection spans climates, price points, and moods.</h2>
+                <p class="lede">These descriptions are synced directly from our properties, ready to power detail pages and booking CTAs.</p>
+            </div>
+            <div class="collection__grid">
+                <article class="property-card" data-hotel="urban-lab">
+                    <img class="property-card__image" src="images/urban-atelier.webp" alt="Lobby of Urban Atelier in Seattle with soft brutalist lines and greenery">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">City lab</p>
+                        <h3>Urban Atelier</h3>
+                        
+                        
+                        <address>123 Atelier Ave<br>Seattle, WA</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+12065550148">+1 (206) 555-0148</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="desert-wellness">
+                    <img class="property-card__image" src="images/sierra-solace.webp" alt="Sierra Solace adobe suites and mineral pool at dusk">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Desert wellness</p>
+                        <h3>Sierra Solace</h3>
+                        
+                        
+                        <address>88 Solstice Way<br>Palm Desert, CA</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+17605550182">+1 (760) 555-0182</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="coastal-club">
+                    <img class="property-card__image" src="images/tide-timber.webp" alt="Oyster bar inside Tide and Timber coastal club">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Coastal members club</p>
+                        <h3>Tide &amp; Timber</h3>
+                        
+                        
+                        <address>417 Drift Pier<br>Portland, ME</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+12075550114">+1 (207) 555-0114</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="alpine-club">
+                    <img class="property-card__image" src="images/firline-refuge.webp" alt="Firline Refuge alpine lodge with wood-fired interior">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Alpine lodge</p>
+                        <h3>Firline Refuge</h3>
+                        
+                        
+                        <address>6 Summit Track<br>Telluride, CO</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+19705550199">+1 (970) 555-0199</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="volcanic-retreat">
+                    <img class="property-card__image" src="images/ember-dunes.webp" alt="Ember Dunes Spa geothermal pool carved into terracotta rock">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Volcanic retreat</p>
+                        <h3>Ember Dunes Spa</h3>
+                        
+                        
+                        <address>77 Ember Loop<br>Sedona, AZ</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+19285550102">+1 (928) 555-0102</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="harbor-studios">
+                    <img class="property-card__image" src="images/lumen-harbor.webp" alt="Modern suites overlooking the harbor at Lumen Harbor Studios">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Harbor residencies</p>
+                        <h3>Lumen Harbor Studios</h3>
+                        
+                        
+                        <address>502 Beacon Quay<br>Halifax, NS</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+17825550126">+1 (782) 555-0126</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="highland-estate">
+                    <img class="property-card__image" src="images/solstice-highlands.webp" alt="Solstice Highlands glasshouse manor overlooking Scottish loch">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Highland estate</p>
+                        <h3>Solstice Highlands</h3>
+                        
+                        
+                        <address>12 Aerie Lane<br>Isle of Skye, UK</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+441470555011">+44 1470 555011</a></p>
+                    </div>
+                </article>
+                <article class="property-card" data-hotel="jungle-studio">
+                    <img class="property-card__image" src="images/verdant-nook.webp" alt="Verdant Nook suspended jungle bungalows with listening room">
+                    <div class="property-card__body">
+                        <p class="property-card__tag">Jungle studio</p>
+                        <h3>Verdant Nook</h3>
+                        
+                        
+                        <address>4 Selva Road<br>Sayulita, MX</address>
+                        <p class="property-card__contact"><a class="property-card__phone" href="tel:+523225550173">+52 322 555 0173</a></p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section journeys" id="journeys">
+        <div class="container">
+            <div class="section__intro">
+                <p class="eyebrow">Signature journeys</p>
+                <h2>Each property owns a ritual-driven path through the stay.</h2>
+                <p class="lede">As soon as the next release lands, these outlines will map to real property experiences so guests can browse “creative sprint” stays versus “restoration” itineraries.</p>
+            </div>
+            <div class="journey__grid">
+                <article class="journey-card">
+                    <h3>Creative Sprint Weekend</h3>
+                    <p>Designed for artists and founders who need a quick change of scenery. Includes studio access, curated playlists, and private tastings.</p>
+                    <ul>
+                        <li>Kickoff salon featuring local makers</li>
+                        <li>Workspace concierge + coffee program</li>
+                        <li>Nightly vinyl drop + slow dinners</li>
+                    </ul>
+                </article>
+                <article class="journey-card">
+                    <h3>Rewild &amp; Recover</h3>
+                    <p>Slow stay that prioritizes breathwork, guided hikes, and analog evenings away from screens.</p>
+                    <ul>
+                        <li>Morning movement coaches</li>
+                        <li>Mineral soak decks + sound baths</li>
+                        <li>Chef-led harvest menus</li>
+                    </ul>
+                </article>
+                <article class="journey-card">
+                    <h3>Night Pulse Residency</h3>
+                    <p>Ideal for nightlife loyalists chasing rare sets, rooftop mixers, and after-hours wellness support.</p>
+                    <ul>
+                        <li>Late check-in rituals</li>
+                        <li>VIP access to partner venues</li>
+                        <li>Next-day restore treatments</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section data-callout" id="operations">
+        <div class="container data-callout__grid">
+            <div>
+                <p class="eyebrow">Operations</p>
+                <h2>Hotels stay synchronized through one playbook.</h2>
+                <p class="lede">Our hospitality team keeps every property aligned—from booking engines to loyalty messaging—so updates appear everywhere at once.</p>
+                <div class="data-points">
+                    <div>
+                        <h3>Shared standards</h3>
+                        <p>Hero copy, vibe, rate bands, room counts, services, imagery, and CTAs are governed centrally.</p>
+                    </div>
+                    <div>
+                        <h3>Localized touches</h3>
+                        <p>Neighborhood notes, cultural partners, playlists, scent palette, and concierge shifts stay unique to each address.</p>
+                    </div>
+                </div>
+            </div>
+            <aside class="data-steps">
+                <h3>Release cadence</h3>
+                <ol>
+                    <li>Audit each property narrative and photography.</li>
+                    <li>Align the shared standards across the collection.</li>
+                    <li>Roll out updates to cards, detail pages, and booking CTAs.</li>
+                    <li>Push the same story to partner booking engines.</li>
+                </ol>
+                <p class="muted">Everything you see is live Horizon Atlas content; the operations cadence simply keeps it fresh everywhere.</p>
+            </aside>
+        </div>
+    </section>
+
+    
+
+    
+
+    <section class="section contact" id="contact">
+        <div class="container contact__card">
+            <div>
+                <p class="eyebrow">Partner with us</p>
+                <h2>Own an independent property? Let&rsquo;s align it with Horizon Atlas.</h2>
+                <p class="lede">We partner with developers, chefs, and hoteliers who want to retain their voice while tapping into a global reservation, loyalty, and creative team.</p>
+            </div>
+            <div class="contact__actions">
+                <a class="btn btn-primary" href="#">Submit a property</a>
+                <a class="btn btn-secondary" href="mailto:hello@horizonatlas.com">hello@horizonatlas.com</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer__grid">
+        <div>
+            <img class="brand-logo" src="images/logo1x.png" srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x" alt="Horizon Atlas Hotels logo">
+            <p>Horizon Atlas Hotels</p>
+            <p class="muted">A modern hospitality studio curating independently owned hotels.</p>
+        </div>
+        <div>
+            <h3>Studios</h3>
+            <p>Seattle &middot; Lisbon &middot; Mexico City</p>
+        </div>
+        <div>
+            <h3>Follow</h3>
+            <ul class="footer-links">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Journal</a></li>
+                <li><a href="#">Investor login</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="site-footer__meta">&copy; <span id="year">2024</span> &bull; Horizon Atlas Collection &bull; Designed by Adam Britsch</p>
+</footer>
+    </div>
+
+    <nav class="drawer-nav" id="drawer-nav" aria-label="Mobile navigation">
+        <div class="drawer-nav__header">
+            <img class="brand-logo" src="images/logo1x.png" srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x" alt="Horizon Atlas Hotels logo">
+            <p>Navigate Horizon Atlas</p>
+        </div>
+        <ul>
+            <li><a href="#hero">Overview</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#journeys">Journeys</a></li>
+            <li><a href="#operations">Operations</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="drawer-nav__foot">
+            <a href="mailto:hello@horizonatlas.com">hello@horizonatlas.com</a>
+        </div>
+    </nav>
+</div>
+
+<script src="js/scripts.js"></script>
+</body>
+</html>

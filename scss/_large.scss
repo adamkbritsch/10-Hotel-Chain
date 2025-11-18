@@ -1,0 +1,36 @@
+@media (min-width: 992px) {
+  #page-wrapper .page-content {
+    transform: none;
+  }
+
+  .nav-toggle,
+  .drawer-nav {
+    display: none;
+  }
+
+  .site-nav--inline {
+    display: block;
+    position: static;
+    width: auto;
+    transform: none;
+    margin-left: auto;
+  }
+
+  .site-nav--inline ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+
+  .property-card {
+    grid-template-columns: minmax(260px, 50%) minmax(0, 1fr);
+  }
+
+  .property-card__image {
+    object-fit: cover;
+  }
+}
